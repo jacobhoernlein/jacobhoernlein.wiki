@@ -1,3 +1,4 @@
+## Introduction
 I am participating in the [2022 Advent of Code](https://adventofcode.com/2022) challenge. However, I noticed that for each day, I was repeating a lot of the [same code](https://github.com/jacobhoernlein/adventofcode/tree/main/2022) over and over. So, I decided that I would learn how C++ libraries work.
 
 Libraries in C++ are collections of code that can be pulled into other programs, and their main purpose is to allow developers to reuse code, as well as to save computer resources by not having to continually compile similar code over and over again. They come in two main forms: static and shared.
